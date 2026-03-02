@@ -55,7 +55,9 @@ class HistoryScreen extends StatelessWidget {
                     width: 48,
                     height: 48,
                     decoration: BoxDecoration(
-                      color: _getSeverityColor(scan.severity).withOpacity(0.1),
+                      color: _getSeverityColor(
+                        scan.severity,
+                      ).withValues(alpha: 0.1),
                       borderRadius: BorderRadius.circular(12),
                     ),
                     child: Center(

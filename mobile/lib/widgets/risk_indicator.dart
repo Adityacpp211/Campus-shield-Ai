@@ -24,7 +24,7 @@ class RiskIndicator extends StatelessWidget {
         padding: const EdgeInsets.all(20),
         decoration: BoxDecoration(
           gradient: LinearGradient(
-            colors: [severityColor.withOpacity(0.08), Colors.white],
+            colors: [severityColor.withValues(alpha: 0.08), Colors.white],
             begin: Alignment.topLeft,
             end: Alignment.bottomRight,
           ),
@@ -38,7 +38,7 @@ class RiskIndicator extends StatelessWidget {
               height: 120,
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
-                color: severityColor.withOpacity(0.08),
+                color: severityColor.withValues(alpha: 0.08),
                 border: Border.all(color: severityColor, width: 8),
               ),
               child: Center(

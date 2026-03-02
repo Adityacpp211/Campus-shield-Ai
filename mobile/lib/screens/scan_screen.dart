@@ -29,7 +29,7 @@ class _ScanScreenState extends State<ScanScreen> {
           children: [
             // Header Card
             Card(
-              color: const Color(0xFF1E88E5).withOpacity(0.08),
+              color: const Color(0xFF1E88E5).withValues(alpha: 0.08),
               elevation: 0,
               child: Padding(
                 padding: const EdgeInsets.all(16),
@@ -38,7 +38,7 @@ class _ScanScreenState extends State<ScanScreen> {
                     Container(
                       padding: const EdgeInsets.all(10),
                       decoration: BoxDecoration(
-                        color: const Color(0xFF1E88E5).withOpacity(0.15),
+                        color: const Color(0xFF1E88E5).withValues(alpha: 0.15),
                         borderRadius: BorderRadius.circular(12),
                       ),
                       child: const Icon(
